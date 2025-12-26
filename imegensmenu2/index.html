@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>ImgMenu</title>
+  <style>
+    html, body {
+      width: 100%;
+      height: 100%;
+      margin: 0;
+    }
+
+    body {
+      background-color: transparent;
+      background-repeat: no-repeat;
+      background-position: center;
+      background-size: contain;
+    }
+  </style>
+</head>
+<body>
+
+<script>
+  const params = new URLSearchParams(window.location.search);
+  const image = params.get("image");
+
+  if (image) {
+    document.body.style.backgroundImage = `url(src/${image}.png)`;
+  }
+</script>
+
+</body>
+</html>
